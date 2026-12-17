@@ -1,458 +1,82 @@
-<div align="center">
+<picture><img src=".github/cover.svg" width="100%" alt="CareerVerse"></picture>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B14,35:123C69,70:5B21B6,100:00E5CC&text=CAREERVERSE&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=Discover%20Your%20Path.%20Build%20Your%20Future.&descAlignY=58&descSize=18" alt="CareerVerse banner" />
+**CareerVerse** helps engineering students explore software careers, practice technical skills and prepare for interviews. The dashboard connects assessment results with learning milestones, coding exercises and job discovery.
 
-<p>
-  <a href="#overview"><img src="https://img.shields.io/badge/EXPLORE-OVERVIEW-00E5CC?style=for-the-badge&labelColor=101522" alt="Overview" /></a>
-  <a href="#features"><img src="https://img.shields.io/badge/EXPLORE-FEATURES-8B5CF6?style=for-the-badge&labelColor=101522" alt="Features" /></a>
-  <a href="#architecture"><img src="https://img.shields.io/badge/EXPLORE-ARCHITECTURE-3B82F6?style=for-the-badge&labelColor=101522" alt="Architecture" /></a>
-  <a href="#setup"><img src="https://img.shields.io/badge/EXPLORE-SETUP-10B981?style=for-the-badge&labelColor=101522" alt="Setup" /></a>
-</p>
+[Run locally](#run-locally) · [Architecture](#architecture) · [Project guide](PROJECT_DEFENSE_GUIDE.md) · [Web routes](apps/web/app/) · [Data model](packages/database/prisma/schema.prisma)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2400&pause=700&color=00E5CC&center=true&vCenter=true&width=850&lines=AI-Powered+Career+Discovery;Adaptive+Technical+Learning;Interactive+Coding+Challenges;Interview+Preparation+%2B+Job+Matching" alt="CareerVerse capabilities" />
+## Explore the learner journey
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-15-FFFFFF?style=flat-square&logo=next.js&logoColor=FFFFFF&labelColor=111827" alt="Next.js 15" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=61DAFB&labelColor=111827" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=FFFFFF&labelColor=111827" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Groq-Multi_Model-8B5CF6?style=flat-square&labelColor=111827" alt="Groq multi-model" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=111827" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=FFFFFF&labelColor=111827" alt="Prisma" />
-  <img src="https://img.shields.io/badge/License-MIT-10B981?style=flat-square&labelColor=111827" alt="MIT License" />
-</p>
+| Stage | Try this | What to inspect |
+| --- | --- | --- |
+| Discover | Complete onboarding and review the suggested roles. | How the recommendation uses the answers |
+| Plan | Choose a domain or set a custom goal. | Prerequisites, milestones and practical projects |
+| Practice | Try a challenge, inspect a mistake and retry. | Difficulty, explanations and progress |
+| Prepare | Start a mock interview and review feedback. | Whether the feedback refers to the actual reply |
+| Apply | Open the portfolio and opportunities screens. | Which skills and interests influence the results |
 
-A dynamic AI-driven platform for IT career exploration, adaptive learning, and job readiness.
+### Career domains
 
-</div>
+The learning paths cover frontend, backend, full-stack, mobile, DevOps and cloud, AI and machine learning, data science and cybersecurity. Review generated roadmaps against the learner’s available time and experience.
 
-<a id="overview"></a>
+### Adaptive practice
 
-<img src="https://img.shields.io/badge/01-OVERVIEW-00E5CC?style=flat-square&labelColor=101522" alt="01 Overview" />
+The challenge formats include multiple choice, completing code, identifying bugs and ordering pseudocode. The Practice Lab supports running code. The progression model uses four levels, from Novice through Apprentice and Specialist to Master. Check progress after both a correct answer and a retry.
 
-CareerVerse helps engineering students and aspiring IT professionals discover career directions, develop technical skills, practice with adaptive challenges, prepare for interviews, and explore relevant entry-level opportunities—all within one connected experience.
+## Architecture
 
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <h3>Discover</h3>
-      Find a career direction with AI-guided onboarding and personalized profiling.
-    </td>
-    <td width="33%" align="center">
-      <h3>Develop</h3>
-      Follow structured roadmaps and adaptive technical challenges.
-    </td>
-    <td width="33%" align="center">
-      <h3>Advance</h3>
-      Practice interviews, identify skill gaps, and explore opportunities.
-    </td>
-  </tr>
-</table>
-
-The goal: Turn career uncertainty into a structured, measurable, and personalized learning journey.
-
-<a id="features"></a>
-
-<img src="https://img.shields.io/badge/02-CORE_FEATURES-8B5CF6?style=flat-square&labelColor=101522" alt="02 Core Features" />
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/01-AI_DISCOVERY-00E5CC?style=flat-square&labelColor=101522" alt="AI Discovery" />
-
-A career assessment shaped around the learner.
-
-Context-aware questions generated by AI.
-
-Follow-up questions informed by prior answers.
-
-Personalized career-domain recommendations.
-
-Custom responses through an Others option.
-
-Interactive mentor dialogue and typewriter animations.
-
-Starting-level recommendations and learning summaries.
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/02-ADAPTIVE_DOJO-8B5CF6?style=flat-square&labelColor=101522" alt="Adaptive Dojo" />
-
-Technical practice that responds to performance.
-
-AI-generated challenges.
-
-Difficulty adjustments based on results.
-
-Mistake analysis and conceptual explanations.
-
-Simplified retry questions.
-
-Hearts, streaks, and progress indicators.
-
-Capacity progression from Novice to Master.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/03-PRACTICE_LAB-3B82F6?style=flat-square&labelColor=101522" alt="Practice Lab" />
-
-Learn by solving—not just reading.
-
-Two modes in one workspace: a quick Practice Trial and a LeetCode-style Challenge Arena.
-
-Eight question types: multiple choice, true/false, scenario, code fill, bug hunt, pseudocode ordering, ranking and typed answer.
-
-Coding problems are judged by execution, not string matching: sample and hidden tests run against every submission.
-
-A real multi-language compiler: JavaScript runs in the browser, Python, C, C++, Java, Go, Rust, Node, PHP and more run through the local Piston engine.
-
-Wrong code is diagnosed: the AI mistake pass names the error, points at the line and shows the fix.
-
-Syntax-aware pseudocode and code completion in the conventions of the selected language.
-
-Adaptive difficulty, hearts, combo streaks and per-problem progress.
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/04-WORLD_MAP-10B981?style=flat-square&labelColor=101522" alt="World Map" />
-
-A visible path from fundamentals to career goals.
-
-Eight IT learning domains.
-
-Milestone-based progression.
-
-Prerequisite-driven level unlocking.
-
-AI-generated custom learning roadmaps.
-
-Career-goal-oriented learning sequences.
-
-Clear next steps for continued development.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/05-MOCK_INTERVIEWS-F59E0B?style=flat-square&labelColor=101522" alt="Mock Interviews" />
-
-Build confidence through structured practice.
-
-Role-oriented interview questions.
-
-Technical knowledge evaluation.
-
-Problem-solving feedback.
-
-System-design assessment where relevant.
-
-Communication feedback.
-
-Scorecards and improvement recommendations.
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/06-OPPORTUNITY_MATCHING-F43F5E?style=flat-square&labelColor=101522" alt="Opportunity Matching" />
-
-Connect skills with potential opportunities.
-
-Entry-level jobs and internships.
-
-Profile-aware opportunity matching.
-
-Match scores based on configured criteria.
-
-Skill-gap identification.
-
-Recommended learning actions.
-
-External application links when available.
-
-</td>
-</tr>
-</table>
-
-<img src="https://img.shields.io/badge/07-PERSONALIZED_DASHBOARD-38BDF8?style=flat-square&labelColor=101522" alt="Personalized Dashboard" />
-
-A central workspace for learner progress, career profile, completed milestones, practice activity, and recommended next actions.
-
-<img src="https://img.shields.io/badge/08-PROFILE_PROGRESS-10B981?style=flat-square&labelColor=101522" alt="Profile and Progress" />
-
-The complete profile lives behind the avatar in the top bar — there is no separate page to hunt for.
-
-Real numbers only: tracked study hours, active days, XP, streaks, coins, accepted submissions and check-ins.
-
-A live learning calendar on real local dates, gold ring on today, gold dot on every check-in day.
-
-Two graphs: minutes learned and XP earned over the last 14 days.
-
-A daily check-in that pays XP and coins once per day and survives logout.
-
-A downloadable PDF report carrying the project tag, user details, statistics, charts, calendar, badges and the exact date and time it was generated.
-
-<img src="https://img.shields.io/badge/09-COLLECTION-F59E0B?style=flat-square&labelColor=101522" alt="Collection" />
-
-Every badge earned anywhere in the product, gathered in one collection.
-
-21 badges across streaks, check-ins, study time, missions, XP and accepted code.
-
-Each badge downloads on its own as a 1024×1024 (1:1) image.
-
-Earned and locked states, with the unlock requirement and the date it was earned.
-
-
-<img src="https://img.shields.io/badge/03-CAREER_DOMAINS-3B82F6?style=flat-square&labelColor=101522" alt="03 Career Domains" />
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DOMAIN-01-00E5CC?style=flat-square" alt="Domain 1" />
-
-CAREER REALM
-
-EXAMPLE FOCUS
-
-01
-
-Frontend Development
-
-HTML, CSS, JavaScript, React, accessibility
-
-02
-
-Backend Development
-
-APIs, databases, authentication, server-side logic
-
-03
-
-Full-Stack Development
-
-End-to-end application development
-
-04
-
-DevOps & Cloud
-
-Linux, CI/CD, containers, cloud infrastructure
-
-05
-
-AI & Machine Learning
-
-Python, data preparation, model development
-
-06
-
-Data Science
-
-SQL, statistics, analytics, visualization
-
-07
-
-Cybersecurity
-
-Networking, security fundamentals, threat analysis
-
-08
-
-Mobile Development
-
-Mobile interfaces, application architecture, APIs
-
-</div>
-
-Custom AI Roadmaps
-
-Enter a goal such as “Become a Cloud Architect in 6 months” and generate a structured learning path.
-
-```text
-YOUR CAREER GOAL
-       │
-       ▼
-┌─────────────────────────────┐
-│ 01  FUNDAMENTALS            │
-│    Build prerequisite skills│
-└──────────────┬──────────────┘
-               ▼
-┌─────────────────────────────┐
-│ 02  CORE TECHNOLOGIES       │
-│    Learn role-specific tools│
-└──────────────┬──────────────┘
-               ▼
-┌─────────────────────────────┐
-│ 03  PRACTICAL APPLICATION   │
-│    Solve realistic problems │
-└──────────────┬──────────────┘
-               ▼
-┌─────────────────────────────┐
-│ 04  PORTFOLIO PROJECT       │
-│    Demonstrate your skills  │
-└──────────────┬──────────────┘
-               ▼
-┌─────────────────────────────┐
-│ 05  CAREER PREPARATION      │
-│    Interview & job readiness│
-└─────────────────────────────┘
+```mermaid
+flowchart LR
+    Student --> Web[Next.js application]
+    Web --> Auth[Better Auth]
+    Web --> Routes[Server routes]
+    Routes --> AI[Groq]
+    Routes --> Data[Prisma]
+    Data --> DB[(PostgreSQL)]
+    Routes --> Engine[Optional Piston engine]
+    Web --> Jobs[Configured job provider]
 ```
 
-Generated roadmaps should be reviewed against the learner's experience, target role, and available time.
+The [web app](apps/web/) contains onboarding, the dashboard, learning paths and interview screens. The [API routes](apps/web/app/api/) handle AI requests, authentication, code execution and interview sessions. The monorepo also includes a [NestJS service](apps/api/) and [shared packages](packages/).
 
-<img src="https://img.shields.io/badge/04-ADAPTIVE_LEARNING-10B981?style=flat-square&labelColor=101522" alt="04 Adaptive Learning" />
+## Run locally
 
-<div align="center">
+Use Node.js 20 or later, npm 10 and Docker with Compose. From the repository root, install the workspace dependencies.
 
-<img src="https://img.shields.io/badge/LEVEL_01-NOVICE-38BDF8?style=for-the-badge&labelColor=101522" alt="Novice" />
-<img src="https://img.shields.io/badge/LEVEL_02-APPRENTICE-8B5CF6?style=for-the-badge&labelColor=101522" alt="Apprentice" />
-<img src="https://img.shields.io/badge/LEVEL_03-SPECIALIST-10B981?style=for-the-badge&labelColor=101522" alt="Specialist" />
-<img src="https://img.shields.io/badge/LEVEL_04-MASTER-F59E0B?style=for-the-badge&labelColor=101522" alt="Master" />
-
-</div>
-
-LEARNER ACTION
-
-SYSTEM RESPONSE
-
-Correct answer
-
-Update performance and increase difficulty when appropriate
-
-Incorrect answer
-
-Analyze the error and explain the underlying concept
-
-Repeated misconception
-
-Provide targeted practice where supported
-
-Retry completed
-
-Reassess understanding before continuing
-
-Milestone completed
-
-Update progress and unlock eligible content
-
-Challenge Types
-
-Multiple Choice: Apply concepts to technical scenarios.
-
-Code Fill: Complete missing expressions or statements.
-
-Bug Hunt: Identify faulty logic and select an appropriate correction.
-
-Pseudocode Order: Arrange instructions in valid execution order.
-
-Practice Lab: Run code using supported execution environments.
-
-<a id="architecture"></a>
-
-<img src="https://img.shields.io/badge/05-SYSTEM_ARCHITECTURE-8B5CF6?style=flat-square&labelColor=101522" alt="05 System Architecture" />
-
-<div align="center">
-
-flowchart TB
-    U([Learner]) --> UI[Next.js 15 App Router]
-    UI --> APP[CareerVerse Application Modules]
-
-    APP --> ON[AI Career Onboarding]
-    APP --> DOJO[Adaptive Learning Dojo]
-    APP --> MAP[Career World Map]
-    APP --> INT[Mock Interview Chamber]
-    APP --> JOB[Job & Internship Matcher]
-
-    ON --> API[Server-Side API Layer]
-    DOJO --> API
-    MAP --> API
-    INT --> API
-
-    API --> AI[Groq API · gpt-oss + Qwen]
-    APP --> AUTH[Better Auth]
-    APP --> ORM[Prisma ORM]
-    ORM --> DB[(PostgreSQL)]
-
-    JOB --> EXT[Configured Job Data Provider]
-    DOJO --> PIS[Piston Engine · Optional]
-
-</div>
-
-Architecture Responsibilities
-
-COMPONENT
-
-RESPONSIBILITY
-
-Next.js App Router
-
-Routing, layouts, server-side capabilities
-
-React
-
-Interactive user interface
-
-TypeScript
-
-Type safety and maintainability
-
-AI client and API routes
-
-Server-side model requests and response handling
-
-AI modules
-
-Onboarding, challenge generation, explanations, and roadmaps
-
-Prisma
-
-Database access and schema management
-
-PostgreSQL
-
-Persistent relational data
-
-Better Auth
-
-Authentication and session workflows
-
-Adzuna integration
-
-Job discovery when configured
-
-Piston
-
-Execution of supported programming languages when enabled
-
-Turborepo
-
-Monorepo task orchestration
-
-AI Request Lifecycle
-
-```text
-USER ACTION
-    ↓
-SERVER-SIDE API ROUTE
-    ↓
-INPUT VALIDATION
-    ↓
-GROQ INFERENCE REQUEST
-    ↓
-MODEL RESPONSE
-    ↓
-RESPONSE / SCHEMA VALIDATION
-    ↓
-APPLICATION STATE UPDATE
-    ↓
-DYNAMIC UI RENDER
+```sh
+npm ci
 ```
 
-<img src="https://img.shields.io/badge/06-TECHNOLOGY_STACK-00E5CC?style=flat-square&labelColor=101522" alt="06 Technology Stack" />
+Create `apps/web/.env.local` for development. Supply your own local values and avoid committing them.
+
+| Setting | Purpose |
+| --- | --- |
+| `DATABASE_URL` | PostgreSQL connection matching the [Compose configuration](docker/docker-compose.yml) |
+| `BETTER_AUTH_URL` | Local application origin, normally `http://localhost:3000` |
+| `BETTER_AUTH_SECRET` | A fresh random secret of at least 32 characters |
+| `GROQ_API_KEY` | Server-side key for AI features |
+| `PISTON_URL` | Optional code runner, normally `http://localhost:2000` |
+| `NEXT_PUBLIC_ADZUNA_APP_ID`, `NEXT_PUBLIC_ADZUNA_APP_KEY` | Optional provider configuration. Browser-visible settings must contain only values approved for public clients. |
+
+Start the local services. Set `DATABASE_URL` in the shell used by the Prisma CLI as well. Check that it points to an isolated development database before synchronizing the schema.
+
+```sh
+npm run docker:up
+npm run db:generate
+npx prisma db push --schema=packages/database/prisma/schema.prisma
+npm run dev --workspace=apps/web
+```
+
+Open `http://localhost:3000/`. Use `npm run docker:down` to stop the local services after testing.
+
+## Verify the changes
+
+- Run `npm run typecheck` and `npm run build` from the root.
+- Check sign-in and persistence after logout. Verify that repeated check-ins on the same day do not duplicate rewards.
+- Complete an onboarding session, retry an exercise and review a generated interview response.
+- Check the profile calendar, report export and earned badge downloads.
+- Test the optional job provider and code runner independently. Keep code execution isolated from the application host.
+
+## Technology stack
 
 | LAYER | TECHNOLOGY | PURPOSE |
 | --- | --- | --- |
@@ -474,422 +98,12 @@ DYNAMIC UI RENDER
 | Job Search | Adzuna API, optional | Opportunity discovery |
 | Code Execution | Piston (Docker), optional | Multi-language compilation and runs |
 
-<img src="https://img.shields.io/badge/07-PROJECT_STRUCTURE-3B82F6?style=flat-square&labelColor=101522" alt="07 Project Structure" />
+## Evaluation and next steps
 
-```text
-CareerVerse/
-├── apps/
-│   ├── api/                                   # optional NestJS service
-│   │   ├── src/
-│   │   │   ├── modules/                       # auth · assessment · gamification · onboarding · portfolio · worlds …
-│   │   │   ├── neo4j/                         # graph data layer
-│   │   │   ├── prisma/                        # database service
-│   │   │   ├── redis/                         # cache + pub/sub
-│   │   │   ├── app.module.ts
-│   │   │   └── main.ts
-│   │   ├── .env.example
-│   │   └── package.json
-│   └── web/                                   # Next.js 15 application
-│       ├── app/
-│       │   ├── (app)/                         # signed-in experience
-│       │   │   ├── dashboard/                 # AI recommendations + quick access
-│       │   │   ├── discover/
-│       │   │   ├── interview/                 # AI mock interviews
-│       │   │   ├── onboarding/                # branch-aware career assessment
-│       │   │   ├── opportunities/             # jobs & internships
-│       │   │   ├── portfolio/                 # Collection: badges + 1:1 downloads
-│       │   │   ├── recommendations/
-│       │   │   ├── sandbox/                   # Practice Lab + Challenge Arena
-│       │   │   ├── skill-tree/
-│       │   │   ├── world-map/                 # personalized roadmap
-│       │   │   ├── worlds/
-│       │   │   │   ├── backend/
-│       │   │   │   └── dojo/                  # adaptive trial
-│       │   │   └── layout.tsx                 # top bar, nav, profile panel
-│       │   ├── api/                           # route handlers
-│       │   │   ├── ai/                        # Groq-backed AI routes
-│       │   │   ├── auth/[...all]/             # Better Auth handlers
-│       │   │   ├── execute/                   # Piston code execution
-│       │   │   └── interview/                 # start / answer / end
-│       │   ├── auth/                          # sign-in screen
-│       │   ├── globals.css                    # theme tokens + aurora palette
-│       │   ├── layout.tsx                     # html shell
-│       │   ├── page.tsx                       # landing page
-│       │   ├── premium.css
-│       │   └── providers.tsx                  # client context: game state, sound, data
-│       ├── components/
-│       │   ├── profile-panel.tsx              # avatar panel: stats, calendar, graphs, PDF
-│       │   ├── global-mentor-agent.tsx        # floating AI mentor
-│       │   └── ui/                            # hover-glow-button + shared UI
-│       ├── lib/                               # every shared module
-│       │   ├── activity.ts                    # real study-time tracking + check-ins
-│       │   ├── badges.ts                      # badge rules + 1:1 PNG export
-│       │   ├── challenges.ts                  # question types, judge, mistake explanations
-│       │   ├── code-runner.ts                 # browser + Piston execution
-│       │   ├── user-report.ts                 # PDF learning report (pdf-lib)
-│       │   ├── ai-client.ts  ai-dojo.ts  ai-interview.ts
-│       │   ├── ai-learning-engine.ts  ai-onboarding.ts  interview-llm.ts
-│       │   ├── auth.ts  auth-client.ts  server-route-guard.ts
-│       │   ├── career-taxonomy.ts  realm-match.ts  adaptive-session.ts
-│       │   ├── game-context.tsx  onboarding-questions.ts  branch-check.ts
-│       │   ├── adzuna.ts  groq-speech.ts
-│       │   └── gsap.ts  gsap-premium.ts  sound-engine.ts  samurai-3d-viewer.tsx  clean-samurai.tsx
-│       ├── public/                            # images, manifest, terrain assets
-│       ├── scripts/
-│       │   └── compress-terrain.mjs
-│       ├── .env                               # tracked defaults — placeholder Groq key
-│       ├── .env.local                         # real secrets — gitignored
-│       ├── interview-route-check.mjs          # smoke test for interview routes
-│       └── next.config.js  postcss.config.js  tsconfig.json  package.json
-├── packages/
-│   ├── config/                                # shared tsconfig presets
-│   ├── database/                              # Prisma schema + seed (no migrations yet)
-│   ├── shared/                                # cross-package types + helpers
-│   └── ui/                                    # shared component package
-├── docker/
-│   └── docker-compose.yml                     # Postgres, Redis, Neo4j + Piston engine
-├── .env.example                               # documented environment template
-├── .gitignore
-├── package.json  package-lock.json            # npm workspaces
-├── pnpm-workspace.yaml  turbo.json
-└── README.md  PROJECT_DEFENSE_GUIDE.md
-```
+For the academic evaluation, measure onboarding completion, retry success, roadmap progress and the agreement between interview feedback and human review. Record response times and errors for each provider. These are proposed evaluation measures.
 
+Future work includes spaced repetition, deeper concept tracking and accessibility checks. For contributions, describe the affected workflow, include verification steps and use synthetic examples in screenshots.
 
-<sub>Illustrative repository structure. Confirm actual file paths, package names, and configuration against the project source.</sub>
+## Usage rights
 
-<a id="setup"></a>
-
-<img src="https://img.shields.io/badge/08-GETTING_STARTED-10B981?style=flat-square&labelColor=101522" alt="08 Getting Started" />
-
-Prerequisites
-
-Node.js 20 or newer.
-
-npm or pnpm.
-
-Git.
-
-Groq API credentials.
-
-PostgreSQL and Docker — `npm run docker:up` provides Postgres for sign-in and
-the Practice Lab engine for code execution.
-
-01 · Clone the repository
-
-```bash
-git clone https://github.com/karthiksamak-git/jit23_team49.git
-cd jit23_team49
-```
-
-02 · Install dependencies
-
-Use the package manager configured for the repository.
-
-```bash
-npm install
-```
-
-Or:
-
-```bash
-pnpm install
-```
-
-03 · Configure environment variables
-
-Next.js only reads environment files from the app folder, so create
-`apps/web/.env.local` (gitignored) — a `.env` at the repository root is ignored
-by the Next.js dev server and build:
-
-```bash
-cd apps/web
-
-# AI provider — keep server-side
-GROQ_API_KEY="your_groq_api_key"
-
-# PostgreSQL (matches docker/docker-compose.yml)
-DATABASE_URL="postgresql://careerverse:careerverse_dev@localhost:5432/careerverse?schema=public"
-
-# Better Auth — required, otherwise the build stops with BetterAuthError
-BETTER_AUTH_SECRET="any-32-plus-random-characters"
-BETTER_AUTH_URL="http://localhost:3000"
-
-# Optional job-search provider
-NEXT_PUBLIC_ADZUNA_APP_ID="your_adzuna_app_id"
-NEXT_PUBLIC_ADZUNA_APP_KEY="your_adzuna_app_key"
-
-# Optional Piston engine
-PISTON_URL="http://localhost:2000"
-```
-
-Security: Never commit real API keys or database passwords. NEXT_PUBLIC_ variables may be included in browser bundles; private credentials must not use this prefix.
-
-04 · Start the services and prepare Prisma
-
-Start Docker first — sign-in needs Postgres, and the schema ships without a
-migrations folder, so it is pushed rather than migrated:
-
-```bash
-npm run docker:up        # Postgres, Redis, Neo4j and the Practice Lab engine
-npm run db:generate      # prisma generate
-npx prisma db push --schema=packages/database/prisma/schema.prisma
-```
-
-Run these from the repository root with the Docker daemon running. Use
-`npm run db:migrate` only once you start adding migration files.
-
-05 · Run the application
-
-From apps/web:
-
-```bash
-npm run dev
-```
-
-Or:
-
-```bash
-pnpm dev
-```
-
-Open http://localhost:3000.
-
-06 · Practice Lab code engine
-
-`npm run docker:up` already starts it. To start only the engine:
-
-```bash
-npm run engine:up
-```
-
-Endpoint: http://localhost:2000 — set `PISTON_URL` if it runs elsewhere.
-JavaScript executes in the browser without the engine; every other language
-in the compiler and Challenge Arena runs through it.
-
-07 · Verify the main workflows
-
-Landing page and navigation render correctly.
-
-Authentication works when configured.
-
-Onboarding questions load.
-
-AI requests use the server-side integration.
-
-Challenges accept and evaluate answers.
-
-Incorrect answers trigger the configured retry flow.
-
-Roadmap progression updates correctly.
-
-Interview feedback is generated.
-
-Opportunity discovery works when configured.
-
-Database-backed data persists correctly.
-
-Supported code-execution workflows run as expected.
-
-Profile panel opens from the avatar with real stats, calendar and graphs.
-
-Daily check-in awards XP and coins once per day and persists after logout.
-
-PDF report downloads with the project tag, charts and generation timestamp.
-
-Collection page downloads any earned badge as a 1:1 image.
-
-<img src="https://img.shields.io/badge/09-DESIGN_SYSTEM-8B5CF6?style=flat-square&labelColor=101522" alt="09 Design System" />
-
-<div align="center">
-
-COLOR
-
-HEX
-
-ROLE
-
-<img src="https://img.shields.io/badge/TEAL-00E5CC?style=flat-square" alt="Teal" />
-
-#00E5CC
-
-Primary actions and highlights
-
-<img src="https://img.shields.io/badge/PURPLE-8B5CF6?style=flat-square" alt="Purple" />
-
-#8B5CF6
-
-AI features and secondary accents
-
-<img src="https://img.shields.io/badge/EMERALD-10B981?style=flat-square" alt="Emerald" />
-
-#10B981
-
-Success and completion
-
-<img src="https://img.shields.io/badge/AMBER-F59E0B?style=flat-square" alt="Amber" />
-
-#F59E0B
-
-Progress and attention
-
-<img src="https://img.shields.io/badge/ROSE-F43F5E?style=flat-square" alt="Rose" />
-
-#F43F5E
-
-Errors and alerts
-
-<img src="https://img.shields.io/badge/BLUE-3B82F6?style=flat-square" alt="Blue" />
-
-#3B82F6
-
-Information and secondary actions
-
-<img src="https://img.shields.io/badge/BACKGROUND-080B14?style=flat-square" alt="Background" />
-
-#080B14
-
-Main background
-
-<img src="https://img.shields.io/badge/SURFACE-111827?style=flat-square" alt="Surface" />
-
-#111827
-
-Cards and panels
-
-</div>
-
-Design principles: clear typography, consistent spacing, responsive layouts, accessible contrast, purposeful animation, and meaningful feedback for user actions.
-
-<img src="https://img.shields.io/badge/10-SECURITY_&_RELIABILITY-F43F5E?style=flat-square&labelColor=101522" alt="10 Security and Reliability" />
-
-Keep private API credentials server-side.
-
-Validate user input and model-generated responses.
-
-Apply authentication, authorization, and rate limits to protected routes.
-
-Handle provider errors, timeouts, and malformed output.
-
-Do not execute generated code without appropriate isolation.
-
-Apply CPU, memory, time, filesystem, and network restrictions to code execution.
-
-Protect learner profiles, progress records, and interview responses.
-
-Review third-party provider terms and data-retention requirements.
-
-<img src="https://img.shields.io/badge/11-ACADEMIC_PROJECT-3B82F6?style=flat-square&labelColor=101522" alt="11 Academic Project" />
-
-Problem Statement
-
-Engineering students and IT beginners often struggle to select a career direction, identify role-specific skills, organize their learning, evaluate technical ability, and prepare for entry-level opportunities.
-
-CareerVerse proposes an integrated AI-assisted platform that connects career discovery, adaptive technical practice, structured roadmaps, interview preparation, and opportunity exploration.
-
-Objectives
-
-Generate contextual career-assessment questions.
-
-Recommend relevant IT domains and learning paths.
-
-Adapt challenge difficulty to learner performance.
-
-Explain mistakes and support targeted retries.
-
-Track progress through learning milestones.
-
-Provide structured mock interview feedback.
-
-Connect skills with relevant job and internship listings.
-
-Suggested Evaluation Metrics
-
-AREA
-
-METRIC
-
-Onboarding
-
-Completion rate and question relevance
-
-Learning
-
-Challenge completion and retry success
-
-Adaptivity
-
-Appropriate difficulty adjustments
-
-Roadmaps
-
-Milestone completion rate
-
-Interviews
-
-Agreement with human evaluators
-
-Matching
-
-Relevance of recommended opportunities
-
-Performance
-
-Response time and error rate
-
-Usability
-
-Task completion and learner feedback
-
-These are proposed evaluation metrics, not claims of experimentally verified outcomes.
-
-<img src="https://img.shields.io/badge/12-ROADMAP-F59E0B?style=flat-square&labelColor=101522" alt="12 Roadmap" />
-
-Define the career discovery and adaptive learning experience.
-
-Specify eight IT career domains.
-
-Design challenge and retry workflows.
-
-Define roadmap, interview, and opportunity modules.
-
-Expand concept-level knowledge tracking.
-
-Introduce spaced-repetition learning schedules.
-
-Improve AI assessment and recommendation validation.
-
-Expand project-based learning guidance.
-
-Improve analytics, accessibility, and automated testing.
-
-Evaluate learning outcomes and recommendation quality.
-
-<sub>Roadmap items describe project scope and planned improvements. Verify implementation status against the current codebase.</sub>
-
-<img src="https://img.shields.io/badge/13-CONTRIBUTING-00E5CC?style=flat-square&labelColor=101522" alt="13 Contributing" />
-
-Contributions that improve accessibility, technical reliability, learning quality, security, or documentation are welcome.
-
-git checkout -b feature/your-feature-name
-git add .
-git commit -m "feat: describe your change"
-git push origin feature/your-feature-name
-
-Open a pull request and follow the repository's contribution guidelines.
-
-<img src="https://img.shields.io/badge/14-LICENSE-10B981?style=flat-square&labelColor=101522" alt="14 License" />
-
-CareerVerse is intended for distribution under the MIT License as an academic major project. Include the complete license text in the repository's LICENSE file and verify third-party license requirements before redistribution.
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=170&color=0:00E5CC,45:5B21B6,100:080B14&text=BUILD%20YOUR%20FUTURE&fontColor=FFFFFF&fontSize=30&fontAlignY=48" alt="Build your future" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=00E5CC&center=true&vCenter=true&width=750&lines=DISCOVER+YOUR+DIRECTION;DEVELOP+YOUR+POTENTIAL;MAKE+YOUR+NEXT+MOVE" alt="CareerVerse closing message" />
-
-CAREERVERSE
-
-<sub>AI-Powered IT Career Exploration · Adaptive Learning · Job Readiness</sub>
-
-</div>
+This academic project has no standalone license file. Confirm redistribution terms with the project team.
